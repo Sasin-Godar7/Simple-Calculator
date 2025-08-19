@@ -32,6 +32,12 @@ Array.from(buttons).forEach((button) => {
             string=""
              document.querySelector('input').value = string;
         }
+           else if (value === 'M+') {  // Memory plus
+            memory += Number(document.querySelector('input').value || 0);
+        }
+        else if (value === 'M-') {  // Memory minus
+            memory -= Number(document.querySelector('input').value || 0);
+        }
         else{
             string += value;
             document.querySelector('input').value = string;
